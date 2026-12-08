@@ -17,10 +17,9 @@ Most of what I have built lives behind security or IP walls. Here are a few you 
 
   <a href="https://github.com/jasonbono/ThoughtKeeper"><img src="thoughtkeeper-demo.gif" alt="ThoughtKeeper, an AI-native thought-capture app" width="260"></a>
 
-- **[Hark](https://github.com/jasonbono/local-voice)**: read-aloud for the Mac, made for
-  people with dyslexia. Select text anywhere, press a hotkey, and a natural neural voice starts
-  reading in about half a second. Runs entirely on the Mac (Swift menu bar app, local Kokoro
-  model on MLX), so nothing leaves the machine. Free, one-line install.
+- **[Hark](https://github.com/jasonbono/local-voice)**: a Mac app that reads selected text
+  aloud when you press a hotkey, made for people with dyslexia (Swift, Python, Kokoro TTS on
+  MLX). The voice model runs on the Mac, so nothing is sent anywhere.
 
   <a href="https://github.com/jasonbono/local-voice"><img src="hark-window.png" alt="Hark's welcome window" width="300"></a>
   <a href="https://github.com/jasonbono/local-voice"><img src="hark-player.png" alt="Hark's player reading a selected sentence" width="420"></a>
