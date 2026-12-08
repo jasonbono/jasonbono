@@ -17,6 +17,14 @@ Most of what I have built lives behind security or IP walls. Here are a few you 
 
   <a href="https://github.com/jasonbono/ThoughtKeeper"><img src="thoughtkeeper-demo.gif" alt="ThoughtKeeper, an AI-native thought-capture app" width="260"></a>
 
+- **[Hark](https://github.com/jasonbono/local-voice)**: read-aloud for the Mac, made for
+  people with dyslexia. Select text anywhere, press a hotkey, and a natural neural voice starts
+  reading in about half a second. Runs entirely on the Mac (Swift menu bar app, local Kokoro
+  model on MLX), so nothing leaves the machine. Free, one-line install.
+
+  <a href="https://github.com/jasonbono/local-voice"><img src="hark-window.png" alt="Hark's welcome window" width="300"></a>
+  <a href="https://github.com/jasonbono/local-voice"><img src="hark-player.png" alt="Hark's player reading a selected sentence" width="420"></a>
+
 - **[muon-field-averaging](https://github.com/jasonbono/muon-field-averaging)**: physics
   analysis from Fermilab's Muon g-2 experiment (recognized by the 2026 Breakthrough Prize
   in Fundamental Physics). It computes the muon-weighted average magnetic field by convolving
