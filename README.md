@@ -4,6 +4,13 @@ I build AI-native products, and I think like a physicist. Co-Founder and CTO of 
 
 Most of what I have built lives behind security or IP walls. Here are a few you can read:
 
+- **[Hark](https://github.com/jasonbono/local-voice)**: a Mac app that reads selected text
+  aloud when you press a hotkey, made for people with dyslexia (Swift, Python, Kokoro TTS on
+  MLX). The voice model runs on the Mac, so nothing is sent anywhere.
+
+  <a href="https://github.com/jasonbono/local-voice"><img align="top" src="hark-window.png" alt="Hark's welcome window" width="300"></a>
+  <a href="https://github.com/jasonbono/local-voice"><img align="top" src="hark-player.png" alt="Hark's player reading a selected sentence" width="420"></a>
+
 - **[giftaro-public](https://github.com/jasonbono/giftaro-public)**: the code behind
   [Giftaro](https://giftaro.app), a production group-gifting web app (Next.js, React,
   Stripe Connect, Turso/Drizzle). Built with Claude Code, which is how I ship now.
@@ -16,13 +23,6 @@ Most of what I have built lives behind security or IP walls. Here are a few you 
   Hybrid full-text and vector search with an agentic, tool-using assistant.
 
   <a href="https://github.com/jasonbono/ThoughtKeeper"><img src="thoughtkeeper-demo.gif" alt="ThoughtKeeper, an AI-native thought-capture app" width="260"></a>
-
-- **[Hark](https://github.com/jasonbono/local-voice)**: a Mac app that reads selected text
-  aloud when you press a hotkey, made for people with dyslexia (Swift, Python, Kokoro TTS on
-  MLX). The voice model runs on the Mac, so nothing is sent anywhere.
-
-  <a href="https://github.com/jasonbono/local-voice"><img src="hark-window.png" alt="Hark's welcome window" width="300"></a>
-  <a href="https://github.com/jasonbono/local-voice"><img src="hark-player.png" alt="Hark's player reading a selected sentence" width="420"></a>
 
 - **[muon-field-averaging](https://github.com/jasonbono/muon-field-averaging)**: physics
   analysis from Fermilab's Muon g-2 experiment (recognized by the 2026 Breakthrough Prize
