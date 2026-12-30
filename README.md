@@ -24,6 +24,8 @@ Most of what I have built lives behind security or IP walls. Here are a few you 
 
   <a href="https://giftaro.app"><img src="giftaro.gif" alt="Giftaro, a production group-gifting app" width="300"></a>
 
+  <sub>Shown with sample data.</sub>
+
 - **[muon-field-averaging](https://github.com/jasonbono/muon-field-averaging)**: physics
   analysis from Fermilab's Muon g-2 experiment (recognized by the 2026 Breakthrough Prize
   in Fundamental Physics). It computes the muon-weighted average magnetic field by convolving
